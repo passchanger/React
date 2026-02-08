@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Todo.css" />
+    <title>Todo Page</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>To do List</h1>
+      <form id="form">
+        <input type="text" id="title" placeholder="Title" required />
+        <textarea id="description" placeholder="Description"></textarea>
+        <input type="date" id="deadline" placeholder="DeadLine" required />
+        <button type="submit">Add Task</button>
+      </form>
+      <ul id="todoList"></ul>
+    </div>
+    <script src="Todo.js"></script>
+  </body>
+</html>

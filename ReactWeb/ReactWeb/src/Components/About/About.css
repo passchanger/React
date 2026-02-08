@@ -1,0 +1,32 @@
+.About {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.About h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.About p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #475569;
+  max-width: 800px;
+  margin: auto;
+}
+
+@media (max-width: 768px) {
+  .About h1 {
+    font-size: 28px;
+  }
+
+  .About p {
+    font-size: 16px;
+  }
+}

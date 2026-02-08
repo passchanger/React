@@ -1,0 +1,77 @@
+.Contact {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.Contact h1 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.Contact h1::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background-color: #38bdf8;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+.Contact form {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  /* gap: 18px; */
+}
+
+.Contact label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.Contact input,
+.Contact textarea {
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  outline: none;
+}
+
+.Contact textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.Contact button {
+  margin-top: 10px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #38bdf8;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .Contact {
+    margin: 40px 16px;
+    padding: 30px 20px;
+  }
+
+  .Contact h1 {
+    font-size: 28px;
+  }
+}

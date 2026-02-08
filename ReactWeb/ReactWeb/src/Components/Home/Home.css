@@ -1,0 +1,11 @@
+.Home {
+  text-align: center;
+  padding: 20px;
+}
+.Home h1 {
+  color: (var(--primary-color));
+}
+.Home p {
+  font-size: 1.2em;
+  color: var(--content-color);
+}

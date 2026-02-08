@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  width: 600px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#todoForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+form input,
+form textarea {
+  resize: vertical;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: rgb(0, 0, 0);
+}
+
+button {
+  padding: 10px;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkblue;
+}
+
+#todoList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+li {
+  list-style: none;
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+li strong {
+  font-size: 16px;
+  color: #111;
+}
+
+li p {
+  margin: 6px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+li small {
+  color: #007bff;
+  font-weight: 600;
+}
+
+.delete {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #ff4d4f;
+  transition: transform 0.2s;
+}
+
+@media (max-width: 650px) {
+  .container {
+    width: 90%;
+  }
+}
+
+.edit {
+  float: inline-end;
+  background-color: violet;
+  color: black;
+}

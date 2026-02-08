@@ -1,0 +1,31 @@
+:root {
+  --bg-color: #ffffff;
+  --content-color: #222;
+  --primary-color: #007bff;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --content-color: #ffffff;
+  --primary-color: #4dabf7;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--content-color);
+  transition: all 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--content-color);
+}
+
+p {
+  color: var(--content-color);
+}
